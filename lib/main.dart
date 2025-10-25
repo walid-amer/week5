@@ -1,20 +1,15 @@
-import 'package:flutter/material.dart';
+import'package:flutter/material.dart';
 import 'home.dart';
+void main()=>runApp(const MyApp());
+class MyApp extends StatelessWidget{
+  const MyApp({Key? key}):super(key:key);
+@override
+  Widget build(BuildContext context){
+  return MaterialApp(
+    title: 'week5',
+    debugShowCheckedModeBanner: false,
+    home: Home(),
+  );
 
-void main() => runApp(const MyApp());
-
-class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      title: 'CSCI410 Week 4 Project',
-      debugShowCheckedModeBanner: false,
-      home: Home()
-    );
-  }
 }
-
-
-
+}
