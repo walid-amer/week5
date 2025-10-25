@@ -26,14 +26,9 @@ class Home extends StatefulWidget{
 
 }
 class _HomeState extends State<Home> {
-  String image = 'assets/a1.jpeg';
+
   // add a list of image assets
-  List<String> images = [
-    'assets/a1.jpeg',
-    'assets/a2.jpeg',
-    'assets/a3.jpeg',
-    'assets/a4.jpeg'
-  ];
+
   // a static counter to keep track of which image will be displayed when we press the button
   static int count = 0;
 
@@ -51,8 +46,7 @@ class _HomeState extends State<Home> {
       }
 
       // update counter so that it doesn't exceed list length - 1
-      count = (count + 1) % images.length;
-      image = images[count];
+
     });
   }
   void updateX(String x) {
@@ -94,7 +88,7 @@ class _HomeState extends State<Home> {
                   onPressed: () {updateText();},
                   child: Text('SUM', style: TextStyle(fontSize: 24.0),)
               ),
-                  Image.asset(image, width: 250.0, height: 250.0) // add image to screen
+
 
 
             ],
